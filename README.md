@@ -1,3 +1,14 @@
+![Docker Zero to Hero Banner](./assets/banner.png)
+
+<div align="center">
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![GitHub stars](https://img.shields.io/github/stars/5uhag/docker-zero-to-hero?style=social)](https://github.com/5uhag/docker-zero-to-hero/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/5uhag/docker-zero-to-hero?style=social)](https://github.com/5uhag/docker-zero-to-hero/network/members)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
+
+</div>
+
 # Docker Zero to Hero 🐳
 
 Welcome to the **Docker Zero to Hero** course! This interactive repository is designed to take you from knowing nothing about Docker to confidently building, shipping, and running containerized applications.
@@ -27,5 +38,35 @@ This course is designed to be hands-on. You can follow along:
 - Basic familiarity with the command line (Terminal/PowerShell).
 - A curiosity to learn!
 
+## 🤝 Contributing
+
+We welcome contributions! Whether it's:
+- 🐛 Reporting bugs
+- 💡 Suggesting new modules
+- ✍️ Fixing typos
+- 📚 Improving explanations
+
+Please read our [Contributing Guidelines](./CONTRIBUTING.md) to get started.
+
+## 💬 Community & Support
+
+- 🌟 **Star this repo** if you find it helpful!
+- 🐛 Found a bug? [Open an issue](https://github.com/5uhag/docker-zero-to-hero/issues/new?template=bug_report.md)
+- 💡 Have an idea? [Request a feature](https://github.com/5uhag/docker-zero-to-hero/issues/new?template=feature_request.md)
+- ❓ Questions? [Ask here](https://github.com/5uhag/docker-zero-to-hero/issues/new?template=question.md)
+
+## 📜 License
+
+This project is licensed under the MIT License - see the [LICENSE](./LICENSE) file for details.
+
 ---
-*Built with ❤️ for the community.*
+
+<div align="center">
+
+**Built with ❤️ for the community**
+
+If this course helped you, consider giving it a ⭐️!
+
+[Report Bug](https://github.com/5uhag/docker-zero-to-hero/issues) • [Request Feature](https://github.com/5uhag/docker-zero-to-hero/issues) • [Contribute](./CONTRIBUTING.md)
+
+</div>
