@@ -13,14 +13,14 @@ This course is designed to be hands-on. You can follow along:
 
 | Module | Topic | Description | Status |
 | :--- | :--- | :--- | :--- |
-| **00** | [Setup & Concepts](./00-setup-and-concepts) | Virtualization vs Containerization. Getting ready. | 🚧 |
-| **01** | [Hello Docker](./01-hello-docker) | Your first container. Lifecycle management. | 🚧 |
-| **02** | [Building Images](./02-building-images) | The Dockerfile. Layers. Context. | ⏳ |
-| **03** | [Data Persistence](./03-data-persistence) | Volumes and Bind Mounts. | ⏳ |
-| **04** | [Networking](./04-networking) | How containers talk to each other. | ⏳ |
-| **05** | [Docker Compose](./05-docker-compose) | Orchestrating multi-container apps. | ⏳ |
-| **06** | [Best Practices](./06-best-practices) | Optimization, Security, Multi-stage builds. | ⏳ |
-| **07** | [Capstone Project](./07-capstone-challenge) | The final boss. Fix the broken app. | ⏳ |
+| **00** | [Setup & Concepts](./00-setup-and-concepts) | Virtualization vs Containerization. Getting ready. | ✅ |
+| **01** | [Hello Docker](./01-hello-docker) | Your first container. Lifecycle management. | ✅ |
+| **02** | [Building Images](./02-building-images) | The Dockerfile. Layers. Context. | ✅ |
+| **03** | [Data Persistence](./03-data-persistence) | Volumes and Bind Mounts. | ✅ |
+| **04** | [Networking](./04-networking) | How containers talk to each other. | ✅ |
+| **05** | [Docker Compose](./05-docker-compose) | Orchestrating multi-container apps. | ✅ |
+| **06** | [Best Practices](./06-best-practices) | Optimization, Security, Multi-stage builds. | ✅ |
+| **07** | [Capstone Project](./07-capstone-challenge) | The final boss. Fix the broken app. | ✅ |
 
 ## 🛠️ Prerequisites
 
